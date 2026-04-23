@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    padding: 0;
+    color: white;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background-color: #001;
+    display: flex;
+}
+
+.menu{
+    width: 85px;
+    height: auto;
+    min-height: 100vh;
+    background-color: #123;
+    padding: 20px;
+    overflow: hidden;
+    transition: 0.5s;
+    
+}
+.menu:hover{
+    width: 260px;
+}
+.menu ul li{
+    transition: 0.5s;
+}
+.menu ul li:hover{
+    padding: 10px;
+}
+.pro{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.pro .img-box {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 3px white solid;
+    overflow: hidden;
+    flex-shrink: 0;
+
+
+}
+.pro .img-box img{
+    width: 100%;
+    height: 100%;
+}
+ul{
+    position: relative;
+    height: 95%;
+}
+li{
+    list-style: none;
+}
+
+li a {
+    display: flex;
+    display: block;
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    transition: 0.5s;
+
+}
+li a:hover,.active,.box:hover,td:hover{
+    background-color:rgba(255, 255, 255, .5) ;
+}
+.log-out{
+    position: absolute;
+    bottom: -30px;
+    width: 100%;
+    background-color: red;
+}
+
+ul li a i{
+    font-size: 30px;
+}
+.content{
+    width: 100%;
+    margin: 10px;
+}
+.header{
+    display: flex;
+    background-color: #0481ff;
+    width: 100%;
+    height: 50px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+.data-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.box{
+    background-color: #123;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    margin: 5px;
+    align-items: center;
+    height: 150px;
+    flex-basis: 150px;
+    flex-grow: 1;
+    border-radius: 10px;
+}
+.box i{
+    font-size: 40px;
+}
+.box .data p{
+    font-size: 30px;
+    font-weight: bold;
+}
+.box .data span{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+table{
+    width: 100%;
+    border-spacing: 10px;
+    text-align: center;
+}
+td{
+    background-color: #123;
+    height: 40px;
+    border-radius: 10px;
+}
+.thead-data{
+    background-color: #0481ff;
+}
+.peice,.count{
+    padding: 6px;
+    border-radius: 10px;
+}
+.peice{
+    background-color: green;
+}
+.count{
+    background-color: gold;
+}
